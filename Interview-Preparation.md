@@ -5,7 +5,7 @@
 4. SOLID Principles
 5. Design Patterns (Singleton Class, Factory Method, Abstract factory, any other design patterns which you used in your project)
 
-**STL**
+**STL:**
 How to insert, delete search and iterate. Time complexity of all operations
 1. map (Ordered/Unordered)
 2. set (Ordered/Unordered)
